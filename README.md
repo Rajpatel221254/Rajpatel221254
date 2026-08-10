@@ -10,8 +10,6 @@
 
 ---
 
-hello
-
 # 💻 About Me
 
 🎓 Computer Engineering Student
