@@ -1,14 +1,23 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071521,50:12304A,100:00C2FF&height=180&section=header&text=Raj%20Patel&fontSize=48&fontColor=E6F7FF&fontAlignY=38&desc=Backend%20%7C%20Full-Stack%20%7C%20Applied%20AI&descSize=16&descAlignY=60" alt="Raj Patel — Backend, Full-Stack and Applied AI" /><h3>I build software that ships, scales, and solves real problems.</h3><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+APIs+with+Node.js+%26+Express;Shipping+Web+%26+Mobile+Products;LLM+Integration+%26+Automation" alt="Full-stack developer; Node.js APIs; web and mobile products; LLM integration" /><p>
-  <a href="https://raj-portfolio-mac.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B2239?style=for-the-badge&logo=vercel&logoColor=00C2FF" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/raj-patel-846b91314/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rajpatel221254@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Rajpatel221254&label=PROFILE%20VIEWS&color=00a1d6&style=for-the-badge" alt="Profile views" />
-</p>
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:071521,50:12304A,100:00C2FF&amp;height=180&amp;section=header&amp;text=Raj%20Patel&amp;fontSize=48&amp;fontColor=E6F7FF&amp;fontAlignY=38&amp;desc=Backend%20%7C%20Full-Stack%20%7C%20Applied%20AI&amp;descSize=16&amp;descAlignY=60" alt="Raj Patel" />
 
-**Ahmedabad, India · B.E. Computer Engineering (GTU), Class of 2027**
+  <br />
+  <img src="./pixel-avatar.png" width="180" height="180" alt="Raj Patel pixel-art avatar" />
+  <br />
 
-🟢 **Open to backend, full-stack, mobile and applied AI engineering opportunities.**
+  <h3>I build software that ships, scales, and solves real problems.</h3>
 
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=1000&amp;color=00C2FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Full-Stack+Developer;Building+APIs+with+Node.js+%26+Express;Shipping+Web+%26+Mobile+Products;LLM+Integration+%26+Automation" alt="Full-stack developer" />
+
+  <p>
+    <a href="https://raj-portfolio-mac.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B2239?style=for-the-badge&amp;logo=vercel&amp;logoColor=00C2FF" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/raj-patel-846b91314/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+    <a href="mailto:rajpatel221254@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+    <img src="https://komarev.com/ghpvc/?username=Rajpatel221254&amp;label=PROFILE%20VIEWS&amp;color=00a1d6&amp;style=for-the-badge" alt="Profile views" />
+  </p>
+
+  <p><strong>📍 Ahmedabad, India · B.E. Computer Engineering (GTU), Class of 2027</strong></p>
+  <p>🟢 <strong>Open to backend, full-stack, mobile and applied AI engineering opportunities.</strong></p>
 </div>
 
 ---
@@ -25,7 +34,7 @@
 
 ## 👨‍💻 About me
 
-I'm a final-year Computer Engineering student and backend-focused full-stack developer with **8+ months of internship experience** building web and mobile products. My favorite work is at the intersection of product engineering, deployment infrastructure and applied AI.
+I'm a final-year Computer Engineering student and backend-focused full-stack developer with **1+ year of internship experience** building web and mobile products. My favorite work is at the intersection of product engineering, deployment infrastructure and applied AI.
 
 - 🔧 **Build:** REST APIs, authentication, real-time web apps and React Native interfaces.
 - 📦 **Ship:** Docker-backed workflows, MongoDB and Redis, cloud deployments.
@@ -42,26 +51,55 @@ I'm a final-year Computer Engineering student and backend-focused full-stack dev
 
 ## 🛠️ Technology stack
 
-<div align="center">
+### Frontend & Mobile
 
-| Domain                       | Tools                                                                                                                                                                                                           |
-| :--------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Frontend & mobile**  | `<img src="https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,redux,vite" alt="React, JavaScript, TypeScript, HTML, CSS, Tailwind, Redux, Vite" />`React Native · Angular (working knowledge) |
-| **Backend & APIs**     | `<img src="https://skillicons.dev/icons?i=nodejs,express,postman" alt="Node.js, Express, Postman" />`REST · Socket.IO · OAuth / Passport.js                                                            |
-| **Databases & cache**  | `<img src="https://skillicons.dev/icons?i=mongodb,redis" alt="MongoDB, Redis" />`Mongoose                                                                                                                |
-| **Cloud & DevOps**     | `<img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux" alt="Docker, AWS, Git, GitHub, Linux" />`Containerization · Reverse proxy workflows                                              |
-| **Applied AI**         | LangGraph · LangChain · LLM integration · Gemini · Mistral · Cohere · OpenRouter                                                                                                                          |
-| **Currently learning** | `<img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" />` System design · Microservices                                                                                                     |
+![Frontend skills](https://skillicons.dev/icons?i=react,js,ts,html,css,tailwind,redux,vite&perline=8)
 
-</div>
+React · JavaScript · TypeScript · HTML · CSS · Tailwind CSS · Redux · Vite · React Native · Angular (working knowledge)
+
+### Backend & APIs
+
+![Backend skills](https://skillicons.dev/icons?i=nodejs,express,postman)
+
+Node.js · Express · REST APIs · Socket.IO · OAuth / Passport.js · Postman
+
+### Databases & Cache
+
+![Database skills](https://skillicons.dev/icons?i=mongodb,redis)
+
+MongoDB · Redis · Mongoose
+
+### Cloud & DevOps
+
+![Cloud and DevOps skills](https://skillicons.dev/icons?i=docker,aws,git,github,linux)
+
+Docker · AWS · Git · GitHub · Linux · Containerization · Reverse proxies
+
+### Applied AI
+
+![AI orchestration](https://img.shields.io/badge/LangGraph-0B2239?style=flat-square&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+
+LangGraph · LangChain · LLM integration · Gemini · Mistral · Cohere · OpenRouter
+
+### Currently learning
+
+![Kubernetes](https://skillicons.dev/icons?i=kubernetes)
+
+Kubernetes · System Design · Microservices
+
+---
 
 ## 🚀 Featured projects
 
 ### 01 · QuickLive — Deployment infrastructure
 
-`<a href="https://quicklive.tech/"><img src="https://img.shields.io/badge/Live%20Demo-00A3D9?style=flat-square&logo=vercel&logoColor=white" alt="QuickLive demo" />``</a>`
-`<a href="https://github.com/Aryan-hatake/Deployment_Panel"><img src="https://img.shields.io/badge/Team%20Repository-181717?style=flat-square&logo=github" alt="QuickLive team repository" />``</a>`
-`<img src="https://img.shields.io/badge/Hackathon-Winner-F5B941?style=flat-square&logoColor=white" alt="Hackathon winner" />`
+[![QuickLive demo](https://img.shields.io/badge/Live%20Demo-00A3D9?style=flat-square&logo=vercel&logoColor=white)](https://quicklive.tech/)
+[![QuickLive team repository](https://img.shields.io/badge/Team%20Repository-181717?style=flat-square&logo=github)](https://github.com/Aryan-hatake/Deployment_Panel)
+![Hackathon winner](https://img.shields.io/badge/Hackathon-Winner-F5B941?style=flat-square&logoColor=white)
+
+[Live demo](https://quicklive.tech/) · [Team repository](https://github.com/Aryan-hatake/Deployment_Panel)
 
 A deployment platform that takes a GitHub repository, builds it into a Docker container and serves it through a reverse proxy.
 
@@ -74,8 +112,10 @@ A deployment platform that takes a GitHub repository, builds it into a Docker co
 
 ### 02 · AI Battle Arena — Multi-LLM evaluation
 
-`<a href="https://ai-battle-arena-mbrc.vercel.app/dashboard"><img src="https://img.shields.io/badge/Live%20Demo-00A3D9?style=flat-square&logo=vercel&logoColor=white" alt="AI Battle Arena demo" />``</a>`
-`<a href="https://github.com/Rajpatel221254/Ai-Battle-Arena"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github" alt="AI Battle Arena source code" />``</a>`
+[![AI Battle Arena demo](https://img.shields.io/badge/Live%20Demo-00A3D9?style=flat-square&logo=vercel&logoColor=white)](https://ai-battle-arena-mbrc.vercel.app/dashboard)
+[![AI Battle Arena source code](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github)](https://github.com/Rajpatel221254/Ai-Battle-Arena)
+
+[Live demo](https://ai-battle-arena-mbrc.vercel.app/dashboard) · [Source code](https://github.com/Rajpatel221254/Ai-Battle-Arena)
 
 Compare responses from multiple AI models side by side, then use a separate judge model to score and explain the results.
 
@@ -93,8 +133,10 @@ Built 3D learning features and backend APIs for an interactive educational platf
 
 ### 04 · Developer portfolio — macOS-inspired desktop
 
-`<a href="https://raj-portfolio-mac.vercel.app/"><img src="https://img.shields.io/badge/Explore%20Portfolio-00A3D9?style=flat-square&logo=vercel&logoColor=white" alt="Interactive portfolio" />``</a>`
-`<a href="https://github.com/Rajpatel221254/Mac-os-Portfolio"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github" alt="Portfolio repository" />``</a>`
+[![Interactive portfolio](https://img.shields.io/badge/Explore%20Portfolio-00A3D9?style=flat-square&logo=vercel&logoColor=white)](https://raj-portfolio-mac.vercel.app/)
+[![Portfolio repository](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github)](https://github.com/Rajpatel221254/Mac-os-Portfolio)
+
+[Live portfolio](https://raj-portfolio-mac.vercel.app/) · [Source code](https://github.com/Rajpatel221254/Mac-os-Portfolio)
 
 A macOS-inspired desktop experience featuring interactive windows, application navigation and a developer portfolio.
 
@@ -111,18 +153,15 @@ A macOS-inspired desktop experience featuring interactive windows, application n
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rajpatel221254&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajpatel221254&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+![GitHub contribution streak](https://streak-stats.demolab.com?user=Rajpatel221254&theme=tokyonight&hide_border=true)
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Rajpatel221254&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rajpatel221254&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Rajpatel221254&theme=tokyo-night&hide_border=true)
 
 </div>
 
 <!-- Optional: enable if your contribution-snake workflow has generated this SVG.
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Rajpatel221254/Rajpatel221254/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+![Contribution snake](https://raw.githubusercontent.com/Rajpatel221254/Rajpatel221254/output/github-contribution-grid-snake-dark.svg)
 </div>
 -->
 
@@ -134,6 +173,6 @@ A macOS-inspired desktop experience featuring interactive windows, application n
 
 [Portfolio](https://raj-portfolio-mac.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/raj-patel-846b91314/) · [Email](mailto:rajpatel221254@gmail.com)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071521,50:12304A,100:00C2FF&height=100&section=footer" alt="" />
+![Decorative wave](https://capsule-render.vercel.app/api?type=waving&color=0:071521,50:12304A,100:00C2FF&height=100&section=footer)
 
 </div>
