@@ -1,10 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071521,50:12304A,100:00C2FF&height=180&section=header&text=Raj%20Patel&fontSize=48&fontColor=E6F7FF&fontAlignY=38&desc=Backend%20%7C%20Full-Stack%20%7C%20Applied%20AI&descSize=16&descAlignY=60" alt="Raj Patel — Backend, Full-Stack and Applied AI" />
-
-<h3>I build software that ships, scales, and solves real problems.</h3>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+APIs+with+Node.js+%26+Express;Shipping+Web+%26+Mobile+Products;LLM+Integration+%26+Automation" alt="Full-stack developer; Node.js APIs; web and mobile products; LLM integration" />
-
-<p>
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071521,50:12304A,100:00C2FF&height=180&section=header&text=Raj%20Patel&fontSize=48&fontColor=E6F7FF&fontAlignY=38&desc=Backend%20%7C%20Full-Stack%20%7C%20Applied%20AI&descSize=16&descAlignY=60" alt="Raj Patel — Backend, Full-Stack and Applied AI" /><h3>I build software that ships, scales, and solves real problems.</h3><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Building+APIs+with+Node.js+%26+Express;Shipping+Web+%26+Mobile+Products;LLM+Integration+%26+Automation" alt="Full-stack developer; Node.js APIs; web and mobile products; LLM integration" /><p>
   <a href="https://raj-portfolio-mac.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B2239?style=for-the-badge&logo=vercel&logoColor=00C2FF" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/raj-patel-846b91314/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rajpatel221254@gmail.com"><img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
